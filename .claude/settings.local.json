@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:fm4wellness.com)",
+      "PowerShell($f=\"c:\\\\Users\\\\Admin\\\\Downloads\\\\FM4therapyorg-main\\\\FM4therapyorg-main\\\\app\\\\globals.css\"; \\(Get-Content $f | Measure-Object -Line\\).Lines)",
+      "PowerShell(npx tsc --noEmit 2>&1)",
+      "PowerShell(npm install 2>&1)",
+      "PowerShell(Set-Location \"C:\\\\Users\\\\Admin\\\\Downloads\\\\FM4therapyorg-main\\\\FM4therapyorg-main\"; Start-Process -FilePath \"npm\" -ArgumentList \"start\" -WindowStyle Hidden; Start-Sleep -Seconds 8; try { \\(Invoke-WebRequest -Uri \"http://localhost:3000/webinar-bonus\" -UseBasicParsing -TimeoutSec 20\\).StatusCode } catch { \"ERR: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(Start-Sleep -Seconds 6; try { $r = Invoke-WebRequest -Uri \"http://localhost:3000/webinar-bonus\" -UseBasicParsing -TimeoutSec 20; \"$\\($r.StatusCode\\) len=$\\($r.Content.Length\\)\" } catch { \"ERR: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(Start-Sleep -Seconds 7; try { $r = Invoke-WebRequest -Uri \"http://localhost:3000/webinar-bonus\" -UseBasicParsing -TimeoutSec 25; \"OK $\\($r.StatusCode\\)\" } catch { \"ERR: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(Start-Sleep -Seconds 3; try { $r = Invoke-WebRequest -Uri \"http://localhost:3000/webinar-bonus\" -UseBasicParsing -TimeoutSec 25; \"OK $\\($r.StatusCode\\)\" } catch { \"ERR: $\\($_.Exception.Message\\)\" })"
+    ]
+  }
+}
